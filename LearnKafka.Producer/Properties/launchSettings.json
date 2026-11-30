@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LearnKafka": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

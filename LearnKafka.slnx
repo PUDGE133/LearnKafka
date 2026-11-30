@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="LearnKafka.Consumer/LearnKafka.Consumer.csproj" Id="7b4f75a9-4c11-4ca0-9ace-5a9e3dd8a19f" />
+  <Project Path="LearnKafka.Producer/LearnKafka.Producer.csproj" />
+</Solution>
